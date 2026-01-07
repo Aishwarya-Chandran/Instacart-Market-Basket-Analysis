@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Ds_Store
+.RDataTmp
+.Instacart_Market_Basket _Analysis..Rproj
+*.Rproj
+data/*.csv
+README.html
+.pkl
+.ipynb_checkpoints
+__pycache__/
+.Ds_Store
+Thumbs.db
